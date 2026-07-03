@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squis</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="pesquisa">
+            <input
+            type="text"
+            id="buscarProduto"
+            placeholder="Buscar produtos..."
+            onkeyup="buscar()">
+        </div>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="energético.html">Energéticos</a>
+            <a href="suco.html">Sucos</a>
+            <a href="refrigerante.html">Refrigerantes</a>
+            <a href="quemsomos.html">Quem somos</a>
+            <a href="ajuda.html">Precisa de ajuda?</a>
+        </nav>
+
+        <div class="icons">
+            <nav>
+                <a href="contato.html"><img src="perfil sem fundo.png" class="perfil"></a>
+                <a href="carrinho.html"><img src="carrinho sem fundo remove.png" class="carrinho"></a>
+            </nav>
+        </div>
+
+    </header>
+
+    <section class="hero">
+        <div class="overlay">
+            <img src="fundo energetico.png" class="fundo">
+        </div>
+    </section>
+
+    <section class="produto">
+        <div class="produto-imagem">
+
+            <img src="Energético.png" alt="Produto">
+
+
+        </div>
+
+        <div class="produto-info">
+
+            <h1>ENERGÉTICO</h1>
+
+            <h2>R$ 10,99</h2>
+
+            <div class="quantidade">
+                <input type="number" value="1">
+
+                <select class="sabores">
+                <option selected disabled>Selecione o sabor</option>
+                <option>GELA CRÂNIO 473ML</option>
+                <option>ABRE MENTE 473ML</option>
+                <option>LOMBRA 473ML</option>
+                </select>
+            </div>
+
+            <div class="acoes-produto">
+
+            <a href="carrinho.html"><button class="comprar">Adicionar ao Carrinho</button></a>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h3>INFORMAÇÕES</h3>
+
+                <a href="quemsomos.html">Quem Somos</a>
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Trocas e Devoluções</a>
+                <a href="#">Rastrear Pedido</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>CONTATO</h3>
+                <p>(31) 99999-9999</p>
+                <p>contato@squis.com</p>
+                <p>
+                    Atendimento de segunda a sábado
+                </p>
+
+            </div>
+        </div>
+
+    </footer>
+
+</body>
+</html>
